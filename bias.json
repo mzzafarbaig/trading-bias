@@ -1,0 +1,14 @@
+{
+  "updated_unix": 1764359220,
+  "valid_until_unix": 0,
+  "risk_level": 0,
+  "risk_note": "Setup file - no analysis yet. The bot will not trade on this file.",
+  "markets": {
+    "USTEC":  {"dir": 0, "conf": 0, "note": "awaiting first run"},
+    "US500":  {"dir": 0, "conf": 0, "note": "awaiting first run"},
+    "XAUUSD": {"dir": 0, "conf": 0, "note": "awaiting first run"},
+    "XAGUSD": {"dir": 0, "conf": 0, "note": "awaiting first run"},
+    "USOIL":  {"dir": 0, "conf": 0, "note": "awaiting first run"},
+    "BTCUSD": {"dir": 0, "conf": 0, "note": "awaiting first run"}
+  }
+}
