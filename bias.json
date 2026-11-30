@@ -1,13 +1,13 @@
 {
-  "updated_unix": 1796014609,
+  "updated_unix": 1796050607,
   "valid_until_unix": 1796100300,
   "risk_level": 1,
-  "risk_note": "US ISM Manufacturing PMI and JOLTS due Tue 1 Dec 8:00 PM PKT; new US tariff proposals under review.",
+  "risk_note": "US ISM Manufacturing PMI and JOLTS due Tue 1 Dec 8:00 PM PKT; Nvidia CEO hearings Tue/Thu; Fed decision 9 Dec.",
   "markets": {
     "USTEC": {
       "dir": -1,
-      "conf": 62,
-      "note": "Downtrend below 20/50-day avgs, Dec 9 Fed hike priced; futures bouncing ~1% today"
+      "conf": 56,
+      "note": "Below 20/50-day avgs, Fed hike priced; tech rally pushed futures up ~0.7% today"
     },
     "US500": {
       "dir": 0,
@@ -32,7 +32,7 @@
     "BTCUSD": {
       "dir": -1,
       "conf": 72,
-      "note": "Record ETF outflows, extreme fear, below all averages; relief bounce risk"
+      "note": "ETF outflows, extreme fear, below all averages; slipped under 60k again today"
     },
     "NVDA": {
       "dir": 0,
