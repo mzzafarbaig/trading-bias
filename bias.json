@@ -1,64 +1,155 @@
 {
-  "updated_unix": 1796147850,
-  "valid_until_unix": 1796186700,
-  "risk_level": 1,
-  "risk_note": "Stocks firm on strong ISM/JOLTS; oil up ~4% on Hormuz mine attacks; ADP Wed 6:15 PM PKT, payrolls Fri 6:30 PM PKT, Fed 9 Dec.",
-  "markets": {
-    "USTEC": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: AI rebound, NQ +1.3% to 1.5-wk high vs downtrend and Fed hike bets",
-      "lo": 27120,
-      "hi": 27770
-    },
-    "US500": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: strong ISM/JOLTS lift stocks but 10y yield 5.04%, Fed hike priced",
-      "lo": 7339,
-      "hi": 7478
-    },
-    "XAUUSD": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: gold -1% on firm dollar/yields and Fed hike bets; R:R too low",
-      "lo": 3565,
-      "hi": 3690
-    },
-    "XAGUSD": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: downtrend but overnight bounce, R:R too low",
-      "lo": 42.3,
-      "hi": 44.7
-    },
-    "USOIL": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: WTI +4% to ~$85-86 on Hormuz mine attacks, contradicts sell case",
-      "lo": 83.0,
-      "hi": 88.0
-    },
-    "BTCUSD": {
-      "dir": -1,
-      "conf": 66,
-      "note": "Below all avgs, ETF outflows 9 days; rebound to ~60.5k with tech trims conf",
-      "lo": 58900,
-      "hi": 61550
-    },
-    "NVDA": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: +3% on report of possible US govt stake; below 20/50-day avgs",
-      "lo": 153.3,
-      "hi": 160.8
-    },
-    "XNGUSD": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: Henry Hub +4.5% on colder outlook, specs heavily short",
-      "lo": 3.4,
-      "hi": 3.68
-    }
+ "updated_unix": 1796169521,
+ "valid_until_unix": 1796273100,
+ "risk_level": 1,
+ "risk_note": "Oil up ~5% on Hormuz attacks and US ending Iran deal talks; ADP 6:15 PM PKT, payrolls Fri 6:30 PM PKT, Fed 9 Dec.",
+ "markets": {
+  "USTEC": {
+   "dir": 1,
+   "conf": 46,
+   "lo": 27045.0,
+   "hi": 28125.0,
+   "ev_t": 1796217300,
+   "ev_dir": 0,
+   "ev_conf": 45,
+   "note": "Slight buy: AI rebound, NQ 1.5-wk high; 5% yields, Fed hike cap. ADP 6:15PM mixed"
+  },
+  "US500": {
+   "dir": 1,
+   "conf": 45,
+   "lo": 7318.0,
+   "hi": 7550.0,
+   "ev_t": 1796217300,
+   "ev_dir": 0,
+   "ev_conf": 45,
+   "note": "Slight buy: strong ISM/JOLTS, 3-day rally; oil spike, 10y 5.05% weigh"
+  },
+  "XAUUSD": {
+   "dir": -1,
+   "conf": 60,
+   "lo": 3515.75,
+   "hi": 3645.75,
+   "ev_t": 1796217300,
+   "ev_dir": -1,
+   "ev_conf": 58,
+   "note": "Sell: dollar 21-mo high, Fed hike bets, ETF outflows. ADP 6:15PM: beat likely, gold dn"
+  },
+  "XAGUSD": {
+   "dir": -1,
+   "conf": 48,
+   "lo": 41.45,
+   "hi": 43.91,
+   "ev_t": 1796217300,
+   "ev_dir": -1,
+   "ev_conf": 52,
+   "note": "Slight sell: strong USD/yields; industrial bid limits drop. ADP beat\u2192down"
+  },
+  "USOIL": {
+   "dir": 1,
+   "conf": 64,
+   "lo": 84.02,
+   "hi": 90.38,
+   "ev_t": 1796225400,
+   "ev_dir": 1,
+   "ev_conf": 55,
+   "note": "Buy: Hormuz attacks, Trump says no Iran deal, API draw. EIA 8:30PM: draw\u2192up"
+  },
+  "XNGUSD": {
+   "dir": 1,
+   "conf": 50,
+   "lo": 3.41,
+   "hi": 3.676,
+   "note": "Slight buy: colder forecast shifts, specs short; record output caps"
+  },
+  "BTCUSD": {
+   "dir": -1,
+   "conf": 55,
+   "lo": 57357.5,
+   "hi": 60937.5,
+   "note": "Sell lean: 8 weekly lower closes, ETF outflows; leverage flush/oversold trims conf"
+  },
+  "NVDA": {
+   "dir": 1,
+   "conf": 43,
+   "lo": 146.62,
+   "hi": 173.42,
+   "note": "Slight buy: govt-stake report, AI rebound 3 days; still below 20/50-day avgs"
+  },
+  "AMD": {
+   "dir": 1,
+   "conf": 45,
+   "lo": 427.25,
+   "hi": 524.45,
+   "note": "Slight buy: +8% AI rebound, MACD turning up; below 50-day avg, volatile"
+  },
+  "MSFT": {
+   "dir": -1,
+   "conf": 62,
+   "lo": 461.46,
+   "hi": 483.86,
+   "note": "Sell: below all avgs, RSI 34, outage SLA costs, Amazon office-app rival"
+  },
+  "AAPL": {
+   "dir": 1,
+   "conf": 48,
+   "lo": 347.06,
+   "hi": 358.06,
+   "note": "Slight buy: above 20/50-day avgs, steady; momentum flat"
+  },
+  "TSLA": {
+   "dir": 1,
+   "conf": 62,
+   "lo": 409.98,
+   "hi": 448.58,
+   "note": "Buy: 5-mo high on SpaceX merger talk, strong EU sales; AGM Thu after window"
+  },
+  "META": {
+   "dir": 1,
+   "conf": 47,
+   "lo": 628.85,
+   "hi": 679.85,
+   "note": "Slight buy: 3-day rebound, MACD up; still below 50-day avg"
+  },
+  "AMZN": {
+   "dir": 1,
+   "conf": 55,
+   "lo": 255.13,
+   "hi": 274.73,
+   "note": "Buy lean: above 20/50-day avgs, new AI office apps; AI trade back"
+  },
+  "GOOGL": {
+   "dir": 1,
+   "conf": 46,
+   "lo": 291.13,
+   "hi": 314.73,
+   "note": "Slight buy: +9% in 2 days on AI rebound; below 50-day, CDS widening"
+  },
+  "EURUSD": {
+   "dir": -1,
+   "conf": 62,
+   "lo": 1.07793,
+   "hi": 1.09053,
+   "ev_t": 1796217300,
+   "ev_dir": -1,
+   "ev_conf": 57,
+   "note": "Sell: 20-mo low, Fed hike vs ECB, oil spike hurts euro. ADP beat\u2192USD up"
+  },
+  "GBPUSD": {
+   "dir": -1,
+   "conf": 52,
+   "lo": 1.29188,
+   "hi": 1.30728,
+   "ev_t": 1796217300,
+   "ev_dir": -1,
+   "ev_conf": 54,
+   "note": "Slight sell: broad USD strength, yields gap. ADP beat\u2192USD up"
+  },
+  "USDJPY": {
+   "dir": 0,
+   "conf": 0,
+   "lo": 159.449,
+   "hi": 161.949,
+   "note": "No lean: above 160 intervention line, BoJ Dec hike vs Fed hikes = binary"
   }
+ }
 }
