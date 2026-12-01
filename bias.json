@@ -1,48 +1,48 @@
 {
-  "updated_unix": 1796061389,
-  "valid_until_unix": 1796100300,
+  "updated_unix": 1796100998,
+  "valid_until_unix": 1796186700,
   "risk_level": 1,
-  "risk_note": "US ISM Manufacturing PMI and JOLTS due Tue 1 Dec 8:00 PM PKT; Nvidia CEO hearings Tue/Thu; payrolls Fri 6:30 PM PKT; Fed 9 Dec.",
+  "risk_note": "US ISM Manufacturing PMI and JOLTS due today 8:00 PM PKT; ADP Wed 6:15 PM PKT; payrolls Fri 6:30 PM PKT; Fed 9 Dec.",
   "markets": {
     "USTEC": {
-      "dir": -1,
-      "conf": 50,
-      "note": "Below 20/50-day avgs, Fed hike priced; but Nasdaq extended tech rally ~1% Monday"
+      "dir": 0,
+      "conf": 0,
+      "note": "No trade: downtrend but Monday AI rebound, futures up, R:R too low"
     },
     "US500": {
       "dir": 0,
       "conf": 0,
-      "note": "No trade: bearish bias but reward:risk too low"
+      "note": "No trade: bearish bias but R:R too low; ISM/JOLTS today"
     },
     "XAUUSD": {
       "dir": 0,
       "conf": 0,
-      "note": "No trade: downtrend vs Friday short-covering rally"
+      "note": "No trade: strong dollar and Fed hike bets vs R:R too low"
     },
     "XAGUSD": {
       "dir": 0,
       "conf": 0,
-      "note": "No trade: big Friday squeeze, reward:risk too low"
+      "note": "No trade: downtrend but overnight bounce, R:R too low"
     },
     "USOIL": {
-      "dir": 0,
-      "conf": 0,
-      "note": "No trade: OPEC+ on hold vs Middle East supply risk"
+      "dir": -1,
+      "conf": 51,
+      "note": "Below 20/50-day avgs, IEA surplus, Saudi price cuts; Hormuz attacks = squeeze risk"
     },
     "BTCUSD": {
       "dir": -1,
-      "conf": 72,
-      "note": "ETF outflows, extreme fear, below all averages; ~58.9k, down 1.8% Monday"
+      "conf": 77,
+      "note": "Record ETF outflows, Strategy index removal, Fed hike, below all avgs; ~60.4k"
     },
     "NVDA": {
       "dir": 0,
       "conf": 0,
-      "note": "No trade: bearish bias, Huang hearings this week, R:R too low"
+      "note": "No trade: below 20/50-day avgs, Huang hearings = headline risk"
     },
     "XNGUSD": {
       "dir": 0,
       "conf": 0,
-      "note": "No trade: mild-winter models, record output, R:R too low"
+      "note": "No trade: mild weather, specs heavily short (squeeze risk)"
     }
   }
 }
