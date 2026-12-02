@@ -1,5 +1,5 @@
 {
- "updated_unix": 1796187600,
+ "updated_unix": 1796190977,
  "valid_until_unix": 1796273100,
  "risk_level": 1,
  "risk_note": "Oil up ~5% on Hormuz tanker attacks, Nasdaq futures soft on Nvidia hearing; ADP 6:15 PM PKT, payrolls Fri 6:30 PM PKT.",
@@ -30,12 +30,12 @@
   "XAUUSD": {
    "dir": -1,
    "conf": 66,
-   "lo": 3511.56,
-   "hi": 3653.07,
+   "lo": 3537.6,
+   "hi": 3679.1,
    "ev_t": 1796217300,
    "ev_dir": -1,
    "ev_conf": 53,
-   "note": "Sell: USD 21-mo high, Fed hikes. ADP beat→gold dn; against: oversold, 3550 sup"
+   "note": "Sell: USD 21-mo high, Fed hikes. ADP beat\u2192gold dn; against: oversold, 3550 sup"
   },
   "XAGUSD": {
    "dir": -1,
@@ -135,7 +135,7 @@
    "ev_t": 1796217300,
    "ev_dir": -1,
    "ev_conf": 55,
-   "note": "Sell: 20-mo low, Fed hikes vs ECB, oil hurts EUR. ADP beat→USD up; against: oversold"
+   "note": "Sell: 20-mo low, Fed hikes vs ECB, oil hurts EUR. ADP beat\u2192USD up; against: oversold"
   },
   "GBPUSD": {
    "dir": -1,
@@ -145,7 +145,7 @@
    "ev_t": 1796217300,
    "ev_dir": -1,
    "ev_conf": 52,
-   "note": "Sell: USD strength, Strong Sell all TFs. ADP beat→USD up; against: 20-mo low"
+   "note": "Sell: USD strength, Strong Sell all TFs. ADP beat\u2192USD up; against: 20-mo low"
   },
   "USDJPY": {
    "dir": 0,
