@@ -1,21 +1,21 @@
 {
- "updated_unix": 1796190977,
+ "updated_unix": 1796194595,
  "valid_until_unix": 1796273100,
  "risk_level": 1,
- "risk_note": "Oil up ~5% on Hormuz tanker attacks, Nasdaq futures soft on Nvidia hearing; ADP 6:15 PM PKT, payrolls Fri 6:30 PM PKT.",
+ "risk_note": "NQ futures -1% on Nvidia testimony fallout, oil holds 5% gain on Hormuz; ADP 6:15 PM PKT, NFP Fri 6:30 PM.",
  "regime_score": 34,
  "regime_ceiling": 45,
  "regime_note": "Uptrend 34 Cautious, breadth unavailable, defensive 30-60%",
  "markets": {
   "USTEC": {
    "dir": -1,
-   "conf": 48,
+   "conf": 51,
    "lo": 26726.85,
    "hi": 27803.89,
    "ev_t": 1796217300,
    "ev_dir": 0,
    "ev_conf": 45,
-   "note": "Slight sell: NQ -0.7% on Huang hearing, 10y 5%+; against: 3-day AI rally"
+   "note": "Sell: NQ fut -1% on Huang fallout, 10y above 5%; against: 3-day AI rally"
   },
   "US500": {
    "dir": -1,
@@ -39,13 +39,13 @@
   },
   "XAGUSD": {
    "dir": -1,
-   "conf": 55,
-   "lo": 40.97,
-   "hi": 44.14,
+   "conf": 50,
+   "lo": 41.72,
+   "hi": 44.9,
    "ev_t": 1796217300,
    "ev_dir": -1,
    "ev_conf": 51,
-   "note": "Sell: Strong Sell daily, hawkish Fed; against: +8% 5-day bounce, copper bid"
+   "note": "Slight sell: Strong Sell daily, hawkish Fed; against: +1% today, 5-day bounce"
   },
   "USOIL": {
    "dir": 1,
@@ -73,10 +73,10 @@
   },
   "NVDA": {
    "dir": -1,
-   "conf": 49,
+   "conf": 52,
    "lo": 145.44,
    "hi": 163.41,
-   "note": "Slight sell: lawmakers fault Huang, far below 50d; against: govt-stake talk"
+   "note": "Slight sell: lawmakers fault Huang, gains erased overnight; against: stake talk"
   },
   "AMD": {
    "dir": 1,
