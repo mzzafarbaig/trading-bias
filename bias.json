@@ -1,18 +1,18 @@
 {
- "updated_unix": 1796169521,
+ "updated_unix": 1796173012,
  "valid_until_unix": 1796273100,
  "risk_level": 1,
  "risk_note": "Oil up ~5% on Hormuz attacks and US ending Iran deal talks; ADP 6:15 PM PKT, payrolls Fri 6:30 PM PKT, Fed 9 Dec.",
  "markets": {
   "USTEC": {
    "dir": 1,
-   "conf": 46,
+   "conf": 44,
    "lo": 27045.0,
    "hi": 28125.0,
    "ev_t": 1796217300,
    "ev_dir": 0,
    "ev_conf": 45,
-   "note": "Slight buy: AI rebound, NQ 1.5-wk high; 5% yields, Fed hike cap. ADP 6:15PM mixed"
+   "note": "Slight buy: chip rally, NQ 1.5-wk high; Marvell dip AH, 5% yields. ADP 6:15PM mixed"
   },
   "US500": {
    "dir": 1,
@@ -46,13 +46,13 @@
   },
   "USOIL": {
    "dir": 1,
-   "conf": 64,
+   "conf": 61,
    "lo": 84.02,
    "hi": 90.38,
    "ev_t": 1796225400,
-   "ev_dir": 1,
-   "ev_conf": 55,
-   "note": "Buy: Hormuz attacks, Trump says no Iran deal, API draw. EIA 8:30PM: draw\u2192up"
+   "ev_dir": 0,
+   "ev_conf": 45,
+   "note": "Buy: Hormuz mine attacks, Trump says no Iran deal. API +0.4M build; EIA 8:30PM unclear"
   },
   "XNGUSD": {
    "dir": 1,
