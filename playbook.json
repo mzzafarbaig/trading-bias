@@ -1,0 +1,22 @@
+{
+ "updated_unix": 1796333099,
+ "note": "Claude playbook. Times are UTC unix. Bot opens one PL trade per zone, never sells above pb_bull or buys below pb_bear, and closes the market's bot trades inside the flat window.",
+ "markets": {
+  "USTEC": {
+   "pb_until": 1796392800,
+   "pb_flat_t": 1796389200,
+   "pb_flat_e": 1796392800,
+   "pb_buy_lo": 27380.0,
+   "pb_buy_hi": 27450.0,
+   "pb_buy_sl": 27300.0,
+   "pb_buy_tp": 27680.0,
+   "pb_sell_lo": 27720.0,
+   "pb_sell_hi": 27760.0,
+   "pb_sell_sl": 27830.0,
+   "pb_sell_tp": 27520.0,
+   "pb_bull": 27850.0,
+   "pb_bear": 26990.0,
+   "phase": "Fri pre-jobs range: buy dip 27380-27450, sell 27720-27760, flat 6-7 PM PKT for NFP"
+  }
+ }
+}
