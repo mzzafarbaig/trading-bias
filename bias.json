@@ -1,11 +1,11 @@
 {
- "updated_unix": 1796414202,
+ "updated_unix": 1796417811,
  "valid_until_unix": 1796620500,
  "wk_until_unix": 1796618700,
  "risk_level": 0,
- "risk_note": "AI-led tech selloff deepened after Nov payrolls fell 6K; VIX near 21. Next: FOMC Dec 9.",
- "vix": 20.8,
- "vix_chg": 12.8,
+ "risk_note": "Tech selloff deepened into the Friday close, VIX +17% to 21.7, Bitcoin at year low. Next: FOMC Dec 9.",
+ "vix": 21.7,
+ "vix_chg": 17.5,
  "regime_score": 45,
  "regime_ceiling": 70,
  "regime_note": "Uptrend 45 Neutral, breadth unavailable, reduced exposure 60-80%",
@@ -31,29 +31,29 @@
    "wk_conf": 0,
    "wk_lo": 7238.24,
    "wk_hi": 7576.26,
-   "note": "Slight sell: S&P -1.1% midday, AI risk-off; against: Dow green, yields lower"
+   "note": "Slight sell: ES ~7302, -1.5% AI risk-off; against: Dow resilient, yields lower"
   },
   "XAUUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 3514.88,
-   "hi": 3815.07,
+   "lo": 3660.0,
+   "hi": 3960.0,
    "wk_dir": -1,
    "wk_conf": 52,
    "wk_lo": 3557.33,
    "wk_hi": 3901.61,
-   "note": "No lean (update): weak NFP lifted gold ~2% to ~3737, contradicts sell; FOMC Dec 9"
+   "note": "No lean (update): ~3810, +1% on weak NFP and risk-off; FOMC Dec 9"
   },
   "XAGUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 40.23,
-   "hi": 47.1,
+   "lo": 42.9,
+   "hi": 49.77,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 41.05,
    "wk_hi": 51.5,
-   "note": "No lean (update): rebounded to ~45.3 after weak NFP, contradicts sell lean"
+   "note": "No lean (update): ~46.3 after weak NFP rebound; FOMC Dec 9"
   },
   "USOIL": {
    "dir": -1,
@@ -79,14 +79,14 @@
   },
   "BTCUSD": {
    "dir": -1,
-   "conf": 50,
-   "lo": 47675.88,
-   "hi": 53943.27,
+   "conf": 53,
+   "lo": 44656.0,
+   "hi": 50656.0,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 46828.41,
    "wk_hi": 55795.5,
-   "note": "Sell: 51.3k, AI risk-off adds pressure after -12% Thu; against: RSI 18 oversold"
+   "note": "Sell: 48.4k new 52w low, -8% day in AI risk-off; against: deeply oversold, 47.5k"
   },
   "NVDA": {
    "dir": -1,
@@ -98,19 +98,19 @@
    "wk_conf": 56,
    "wk_lo": 131.41,
    "wk_hi": 162.06,
-   "note": "Sell: -6.8% premarket on Semafor 10-Q delay report (unconfirmed); against: RSI ~35"
+   "note": "Sell: -7.9% to 138.6, 10-Q delay report; against: oversold, 52w low 124.5 near"
   },
   "AMD": {
    "dir": -1,
-   "conf": 52,
-   "lo": 437.83,
-   "hi": 543.03,
+   "conf": 53,
+   "lo": 384.9,
+   "hi": 490.1,
    "etf": -1,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 409.69,
    "wk_hi": 571.17,
-   "note": "Sell (update): OpenAI revenue miss hits AI chips, XLK down; against: +7% Thu"
+   "note": "Sell: -8% to 451 in AI chip selloff, XLK down; against: oversold, 441 low"
   },
   "MSFT": {
    "dir": -1,
@@ -122,7 +122,7 @@
    "wk_conf": 56,
    "wk_lo": 439.0,
    "wk_hi": 483.98,
-   "note": "Sell: OpenAI revenue miss report, below 20/50d, XLK down; against: RSI ~30"
+   "note": "Sell: -3.7% to 450, OpenAI revenue report, XLK down; against: RSI ~30"
   },
   "AAPL": {
    "dir": 0,
@@ -137,16 +137,16 @@
    "note": "Neutral (update): Nasdaq -2.5% risk-off contradicts slight buy; less AI-exposed"
   },
   "TSLA": {
-   "dir": 1,
-   "conf": 47,
-   "lo": 407.12,
-   "hi": 454.16,
+   "dir": 0,
+   "conf": 0,
+   "lo": 387.36,
+   "hi": 434.36,
    "etf": 1,
    "wk_dir": 1,
    "wk_conf": 64,
    "wk_lo": 405.04,
    "wk_hi": 457.63,
-   "note": "Slight buy: XLY up, uptrend; against: Nasdaq -2.5% risk-off, NFP 6:30PM"
+   "note": "Neutral (update): -3.3% in tech risk-off contradicts slight buy"
   },
   "META": {
    "dir": -1,
@@ -220,14 +220,14 @@
   "INTC": {
    "dir": 0,
    "conf": 0,
-   "lo": 56.73,
-   "hi": 69.39,
+   "lo": 52.28,
+   "hi": 64.94,
    "etf": -1,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 49.52,
    "wk_hi": 76.39,
-   "note": "Range only; wk: below 10/20w MAs but +14% in 10 days, mixed"
+   "note": "Range only; -7% today; wk: below 10/20w MAs, mixed"
   },
   "CSCO": {
    "dir": 0,
