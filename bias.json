@@ -1,9 +1,9 @@
 {
- "updated_unix": 1796421362,
+ "updated_unix": 1796424969,
  "valid_until_unix": 1796620500,
  "wk_until_unix": 1796618700,
  "risk_level": 0,
- "risk_note": "Tech selloff deepened into the Friday close, VIX +17% to 21.7, Bitcoin at year low. Next: FOMC Dec 9.",
+ "risk_note": "Markets closed for the weekend after a tech selloff, VIX 21.7; Bitcoin slid to ~46k. Next: FOMC Dec 9.",
  "vix": 21.7,
  "vix_chg": 17.4,
  "regime_score": 45,
@@ -80,13 +80,13 @@
   "BTCUSD": {
    "dir": -1,
    "conf": 53,
-   "lo": 44656.0,
-   "hi": 50656.0,
+   "lo": 42246.0,
+   "hi": 48246.0,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 46828.41,
    "wk_hi": 55795.5,
-   "note": "Sell: 47.9k new 52w low, -9% day in AI risk-off; against: deeply oversold"
+   "note": "Sell: 46.0k, -12.8% day, new 52w low 44.9k; against: oversold, weekend bounce risk"
   },
   "NVDA": {
    "dir": -1,
