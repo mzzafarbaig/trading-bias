@@ -1,5 +1,5 @@
 {
- "updated_unix": 1796820983,
+ "updated_unix": 1796824617,
  "valid_until_unix": 1796877900,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
@@ -208,8 +208,8 @@
   "EURUSD": {
    "dir": -1,
    "conf": 40,
-   "lo": 1.08483,
-   "hi": 1.08985,
+   "lo": 1.08416,
+   "hi": 1.09216,
    "wk_dir": -1,
    "wk_conf": 50,
    "wk_lo": 1.06379,
@@ -217,7 +217,7 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "Slight sell: near 20-month low, Fed hike; against: USD softer, EUR up to 1.088"
+   "note": "Slight sell: near 20-month low, Fed hike; against: EUR firm 1.089, re-centred"
   },
   "GBPUSD": {
    "dir": 0,
