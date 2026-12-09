@@ -1,11 +1,11 @@
 {
- "updated_unix": 1796828297,
+ "updated_unix": 1796831848,
  "valid_until_unix": 1796877900,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
- "risk_note": "Fed decision Thu Dec 10 12:00 AM PKT, 25bp hike ~95% priced; Nvidia 10-Q due today; VIX ~20.7.",
- "vix": 20.7,
- "vix_chg": -5.3,
+ "risk_note": "Fed decision Thu Dec 10 12:00 AM PKT, 25bp hike fully priced; Nvidia 10-Q still pending; VIX ~21.",
+ "vix": 21.0,
+ "vix_chg": -3.6,
  "regime_score": 57,
  "regime_ceiling": 70,
  "regime_note": "Uptrend 57 Neutral, breadth unavailable, reduced exposure 60-80%",
@@ -76,10 +76,7 @@
    "wk_conf": 45,
    "wk_lo": 72.62,
    "wk_hi": 88.27,
-   "ev_t": 1796830200,
-   "ev_dir": 0,
-   "ev_conf": 45,
-   "note": "No lean: +1.1% to 83.2 on Hormuz tanker mine strikes vs record US output; EIA 8:30PM"
+   "note": "No lean: ~83 on Hormuz tanker risk vs 4 straight stock builds; EIA result unconfirmed"
   },
   "XNGUSD": {
    "dir": 0,
@@ -131,7 +128,7 @@
    "wk_conf": 0,
    "wk_lo": 352.34,
    "wk_hi": 549.94,
-   "note": "No lean: -2.3% to 419 below 50d vs above 200d; chips weak; weak record"
+   "note": "No lean: +3.6% to ~434 with chip bounce vs below 50d; weak record; Fed tonight"
   },
   "MSFT": {
    "dir": 0,
@@ -143,7 +140,7 @@
    "wk_conf": 50,
    "wk_lo": 399.83,
    "wk_hi": 480.1,
-   "note": "No lean: -2.2% to 466 below 50d, XLK weak; re-centred; Fed tonight"
+   "note": "No lean: -3.3% to ~461 below 50d, XLK weak; Fed tonight"
   },
   "AAPL": {
    "dir": 0,
