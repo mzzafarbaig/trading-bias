@@ -1,9 +1,9 @@
 {
- "updated_unix": 1796839004,
+ "updated_unix": 1796842584,
  "valid_until_unix": 1796877900,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
- "risk_note": "Fed decision Thu Dec 10 12:00 AM PKT, 25bp hike ~95% priced; US CPI Thu 6:30 PM PKT; VIX ~21.",
+ "risk_note": "Fed decision out Thu 12:00 AM PKT (25bp hike ~95% priced); US CPI Thu 6:30 PM PKT; VIX ~21.",
  "vix": 21.3,
  "vix_chg": -2.7,
  "regime_score": 57,
@@ -20,9 +20,6 @@
    "wk_conf": 0,
    "wk_lo": 25286.38,
    "wk_hi": 27673.62,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "Sell: AI worries, Fed hike tonight; against: open +0.6% to 26850, VIX -5%, re-centred"
   },
   "US500": {
@@ -34,9 +31,6 @@
    "wk_conf": 0,
    "wk_lo": 7017.48,
    "wk_hi": 7542.52,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "Slight sell into Fed hike; against: open +0.3% to 7280, VIX -5%, re-centred"
   },
   "XAUUSD": {
@@ -48,9 +42,6 @@
    "wk_conf": 47,
    "wk_lo": 3422.62,
    "wk_hi": 3964.67,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "No lean: spot ~3760 below 50/200d, strong USD vs Iran risk; weak record"
   },
   "XAGUSD": {
@@ -62,9 +53,6 @@
    "wk_conf": 0,
    "wk_lo": 39.02,
    "wk_hi": 52.92,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "No lean: ~45.5 below 50/200d vs bounce off lows; weak record; Fed tonight"
   },
   "USOIL": {
@@ -98,9 +86,6 @@
    "wk_conf": 48,
    "wk_lo": 35699.39,
    "wk_hi": 54577.52,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "No lean: +9.6% rally to 50.7k against sell lean; Fed hike decision tonight"
   },
   "NVDA": {
@@ -113,9 +98,6 @@
    "wk_conf": 52,
    "wk_lo": 105.93,
    "wk_hi": 158.54,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "Sell: filing delay, chip-diversion case; against: +1.8% to 132, 10-Q due today"
   },
   "AMD": {
@@ -211,9 +193,6 @@
    "wk_conf": 50,
    "wk_lo": 1.06379,
    "wk_hi": 1.09277,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "Slight sell: near 20-month low, Fed hike; against: EUR firm 1.089, re-centred"
   },
   "GBPUSD": {
@@ -225,9 +204,6 @@
    "wk_conf": 48,
    "wk_lo": 1.2767,
    "wk_hi": 1.31105,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "No lean: GBP firm at 1.304 vs below 50/200d; Fed hike tonight"
   },
   "USDJPY": {
@@ -239,9 +215,6 @@
    "wk_conf": 0,
    "wk_lo": 158.869,
    "wk_hi": 162.945,
-   "ev_t": 1796842800,
-   "ev_dir": 0,
-   "ev_conf": 50,
    "note": "No lean: 161, Fed hike vs intervention zone 161-162"
   },
   "INTC": {
