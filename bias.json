@@ -1,11 +1,11 @@
 {
- "updated_unix": 1796831848,
+ "updated_unix": 1796835420,
  "valid_until_unix": 1796877900,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
  "risk_note": "Fed decision Thu Dec 10 12:00 AM PKT, 25bp hike fully priced; Nvidia 10-Q still pending; VIX ~21.",
- "vix": 21.0,
- "vix_chg": -3.6,
+ "vix": 21.3,
+ "vix_chg": -2.7,
  "regime_score": 57,
  "regime_ceiling": 70,
  "regime_note": "Uptrend 57 Neutral, breadth unavailable, reduced exposure 60-80%",
@@ -101,7 +101,7 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "No lean: +4% rally to 49.6k against sell lean; Fed hike decision tonight"
+   "note": "No lean: +9.6% rally to 50.7k against sell lean; Fed hike decision tonight"
   },
   "NVDA": {
    "dir": -1,
