@@ -1,11 +1,11 @@
 {
- "updated_unix": 1796824617,
+ "updated_unix": 1796828297,
  "valid_until_unix": 1796877900,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
- "risk_note": "Fed decision Thu Dec 10 12:00 AM PKT, 25bp hike priced; US inflation data Thu; VIX ~22.7.",
- "vix": 22.7,
- "vix_chg": 3.8,
+ "risk_note": "Fed decision Thu Dec 10 12:00 AM PKT, 25bp hike ~95% priced; Nvidia 10-Q due today; VIX ~20.7.",
+ "vix": 20.7,
+ "vix_chg": -5.3,
  "regime_score": 57,
  "regime_ceiling": 70,
  "regime_note": "Uptrend 57 Neutral, breadth unavailable, reduced exposure 60-80%",
@@ -13,9 +13,9 @@
  "markets": {
   "USTEC": {
    "dir": -1,
-   "conf": 54,
-   "lo": 26020.0,
-   "hi": 26820.0,
+   "conf": 46,
+   "lo": 26333.0,
+   "hi": 27163.0,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 25286.38,
@@ -23,13 +23,13 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "Sell: AI worries, Nvidia probe, Fed hike tonight, futs -0.8%; against: Tue +0.9% rebound"
+   "note": "Sell: AI worries, Fed hike tonight; against: open +0.6% to 26850, VIX -5%, re-centred"
   },
   "US500": {
    "dir": -1,
-   "conf": 50,
-   "lo": 7083.5,
-   "hi": 7295.5,
+   "conf": 44,
+   "lo": 7165.0,
+   "hi": 7353.0,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 7017.48,
@@ -37,7 +37,7 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "Slight sell: tech drag before Fed hike, futs -0.6%; against: hike fully priced"
+   "note": "Slight sell into Fed hike; against: open +0.3% to 7280, VIX -5%, re-centred"
   },
   "XAUUSD": {
    "dir": 0,
@@ -68,10 +68,10 @@
    "note": "No lean: ~45.5 below 50/200d vs bounce off lows; weak record; Fed tonight"
   },
   "USOIL": {
-   "dir": -1,
-   "conf": 45,
-   "lo": 79.06,
-   "hi": 84.08,
+   "dir": 0,
+   "conf": 0,
+   "lo": 80.84,
+   "hi": 85.5,
    "wk_dir": -1,
    "wk_conf": 45,
    "wk_lo": 72.62,
@@ -79,7 +79,7 @@
    "ev_t": 1796830200,
    "ev_dir": 0,
    "ev_conf": 45,
-   "note": "Slight sell: WTI ~82 on US builds, record output; against: Iran war supply risk"
+   "note": "No lean: +1.1% to 83.2 on Hormuz tanker mine strikes vs record US output; EIA 8:30PM"
   },
   "XNGUSD": {
    "dir": 0,
@@ -90,7 +90,7 @@
    "wk_conf": 0,
    "wk_lo": 3.26,
    "wk_hi": 3.98,
-   "note": "No lean: record output vs winter demand; price unverified"
+   "note": "No lean: 3.65 +1.2%, record output vs winter demand"
   },
   "BTCUSD": {
    "dir": 0,
@@ -108,7 +108,7 @@
   },
   "NVDA": {
    "dir": -1,
-   "conf": 53,
+   "conf": 48,
    "lo": 115.42,
    "hi": 138.53,
    "etf": -1,
@@ -119,7 +119,7 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "Sell: filing delay, chip-diversion case, 5 losses; against: 52w low, filing due"
+   "note": "Sell: filing delay, chip-diversion case; against: +1.8% to 132, 10-Q due today"
   },
   "AMD": {
    "dir": 0,
@@ -136,14 +136,14 @@
   "MSFT": {
    "dir": 0,
    "conf": 0,
-   "lo": 462.4,
-   "hi": 491.36,
+   "lo": 454.4,
+   "hi": 478.4,
    "etf": -1,
    "wk_dir": -1,
    "wk_conf": 50,
    "wk_lo": 399.83,
    "wk_hi": 480.1,
-   "note": "No lean: +4% to 477 vs below 50d, XLK down, Fed tonight"
+   "note": "No lean: -2.2% to 466 below 50d, XLK weak; re-centred; Fed tonight"
   },
   "AAPL": {
    "dir": 0,
