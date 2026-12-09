@@ -1,5 +1,5 @@
 {
- "updated_unix": 1796853393,
+ "updated_unix": 1796856967,
  "valid_until_unix": 1796877900,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
@@ -13,25 +13,25 @@
  "markets": {
   "USTEC": {
    "dir": -1,
-   "conf": 49,
+   "conf": 46,
    "lo": 26333.0,
    "hi": 27163.0,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 25286.38,
    "wk_hi": 27673.62,
-   "note": "Sell: hawkish Fed hike, AI worries; against: only -0.6%, yields down, CPI Thu"
+   "note": "Sell: hawkish Fed hike, AI worries; against: futures rebounding, yields down, CPI Thu"
   },
   "US500": {
    "dir": -1,
-   "conf": 47,
+   "conf": 44,
    "lo": 7165.0,
    "hi": 7353.0,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 7017.48,
    "wk_hi": 7542.52,
-   "note": "Slight sell after hawkish hike, -0.7%; against: yields down, CPI Thu 6:30PM"
+   "note": "Slight sell after hawkish hike; against: futures edging up ~7264, CPI Thu 6:30PM"
   },
   "XAUUSD": {
    "dir": 0,
