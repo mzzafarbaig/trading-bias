@@ -20,9 +20,6 @@
    "wk_conf": 0,
    "wk_lo": 25286.38,
    "wk_hi": 27673.62,
-   "ev_t": 1796909400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "note": "Sell: hawkish Fed hike, AI worries; against: only -0.6%, yields down, CPI Thu"
   },
   "US500": {
@@ -34,9 +31,6 @@
    "wk_conf": 0,
    "wk_lo": 7017.48,
    "wk_hi": 7542.52,
-   "ev_t": 1796909400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "note": "Slight sell after hawkish hike, -0.7%; against: yields down, CPI Thu 6:30PM"
   },
   "XAUUSD": {
@@ -48,9 +42,6 @@
    "wk_conf": 47,
    "wk_lo": 3422.62,
    "wk_hi": 3964.67,
-   "ev_t": 1796909400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "note": "No lean: -0.7% to ~3770 on firm USD after hike vs Iran risk; weak record"
   },
   "XAGUSD": {
@@ -62,9 +53,6 @@
    "wk_conf": 0,
    "wk_lo": 39.02,
    "wk_hi": 52.92,
-   "ev_t": 1796909400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "note": "No lean: ~45 below 50/200d vs bounce off lows; weak record; CPI Thu"
   },
   "USOIL": {
@@ -205,9 +193,6 @@
    "wk_conf": 50,
    "wk_lo": 1.06379,
    "wk_hi": 1.09277,
-   "ev_t": 1796909400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "note": "Slight sell: Fed hike + 2027 hikes, DXY +0.4%; re-centred; against: CPI Thu"
   },
   "GBPUSD": {
@@ -219,9 +204,6 @@
    "wk_conf": 48,
    "wk_lo": 1.2767,
    "wk_hi": 1.31105,
-   "ev_t": 1796909400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "note": "Slight sell: hawkish Fed, DXY +0.4%; re-centred; against: below 1.30 support"
   },
   "USDJPY": {
@@ -233,9 +215,6 @@
    "wk_conf": 0,
    "wk_lo": 158.869,
    "wk_hi": 162.945,
-   "ev_t": 1796909400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "note": "No lean: Fed hawkish vs intervention zone 161-162; re-centred higher"
   },
   "INTC": {
