@@ -1,5 +1,5 @@
 {
- "updated_unix": 1796817359,
+ "updated_unix": 1796820983,
  "valid_until_unix": 1796877900,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
@@ -93,10 +93,10 @@
    "note": "No lean: record output vs winter demand; price unverified"
   },
   "BTCUSD": {
-   "dir": -1,
-   "conf": 44,
-   "lo": 42697.51,
-   "hi": 50412.13,
+   "dir": 0,
+   "conf": 0,
+   "lo": 46487.02,
+   "hi": 52748.52,
    "wk_dir": -1,
    "wk_conf": 48,
    "wk_lo": 35699.39,
@@ -104,7 +104,7 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "Slight sell: 47.5k near lows, AI-crypto fears, Fed hike; against: oversold"
+   "note": "No lean: +4% rally to 49.6k against sell lean; Fed hike decision tonight"
   },
   "NVDA": {
    "dir": -1,
@@ -207,9 +207,9 @@
   },
   "EURUSD": {
    "dir": -1,
-   "conf": 46,
-   "lo": 1.08263,
-   "hi": 1.08882,
+   "conf": 40,
+   "lo": 1.08483,
+   "hi": 1.08985,
    "wk_dir": -1,
    "wk_conf": 50,
    "wk_lo": 1.06379,
@@ -217,13 +217,13 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "Slight sell: near 20-month low, Fed hike; against: hike priced, oversold"
+   "note": "Slight sell: near 20-month low, Fed hike; against: USD softer, EUR up to 1.088"
   },
   "GBPUSD": {
-   "dir": -1,
-   "conf": 42,
-   "lo": 1.29615,
-   "hi": 1.30514,
+   "dir": 0,
+   "conf": 0,
+   "lo": 1.30074,
+   "hi": 1.30804,
    "wk_dir": -1,
    "wk_conf": 48,
    "wk_lo": 1.2767,
@@ -231,7 +231,7 @@
    "ev_t": 1796842800,
    "ev_dir": 0,
    "ev_conf": 50,
-   "note": "Slight sell: below 50/200d; against: holding 1.30, BoE hike talk"
+   "note": "No lean: GBP firm at 1.304 vs below 50/200d; Fed hike tonight"
   },
   "USDJPY": {
    "dir": 0,
