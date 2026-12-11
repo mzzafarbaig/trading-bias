@@ -1,11 +1,11 @@
 {
- "updated_unix": 1796975777,
+ "updated_unix": 1796979411,
  "valid_until_unix": 1797225300,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
- "risk_note": "VIX 26.2 after CPI-driven selloff; US funding deadline end of Friday (Sat ~10AM PKT).",
- "vix": 26.2,
- "vix_chg": 26.5,
+ "risk_note": "VIX 27.3 after CPI-week selloff, Fed speakers today; US funding deadline end of Friday (Sat ~10AM PKT).",
+ "vix": 27.3,
+ "vix_chg": 4.0,
  "regime_score": 36,
  "regime_ceiling": 45,
  "regime_note": "Uptrend 36 Cautious, breadth unavailable, defensive 30-60%",
@@ -36,24 +36,24 @@
   "XAUUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 3607.0,
-   "hi": 3729.0,
+   "lo": 3651.0,
+   "hi": 3773.0,
    "wk_dir": -1,
    "wk_conf": 47,
    "wk_lo": 3422.62,
    "wk_hi": 3964.67,
-   "note": "No lean: ~3,668 after -2% on firm USD/yields; weak record, haven bid if shutdown"
+   "note": "No lean: gold rebounding ~3,710s as USD eases; weak record, haven bid if shutdown"
   },
   "XAGUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 41.32,
-   "hi": 43.98,
+   "lo": 42.12,
+   "hi": 44.78,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 39.02,
    "wk_hi": 52.92,
-   "note": "No lean: ~42.65 after -3.9%; weak record; near range middle"
+   "note": "No lean: ~43.5 rebound with gold; weak record; range re-centred"
   },
   "USOIL": {
    "dir": -1,
@@ -187,24 +187,24 @@
   "EURUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 1.0713,
-   "hi": 1.08324,
+   "lo": 1.0769,
+   "hi": 1.08884,
    "wk_dir": -1,
    "wk_conf": 50,
    "wk_lo": 1.06379,
    "wk_hi": 1.09277,
-   "note": "No lean: ~1.0773 after USD firmed post-CPI; weak record, Fed vs ECB both hawkish"
+   "note": "No lean: ~1.0829, +0.6% as USD eases from 21-month high; weak record, Fed vs ECB"
   },
   "GBPUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 1.28332,
-   "hi": 1.29762,
+   "lo": 1.28933,
+   "hi": 1.30363,
    "wk_dir": -1,
    "wk_conf": 48,
    "wk_lo": 1.2767,
    "wk_hi": 1.31105,
-   "note": "No lean: ~1.2905, USD firm post-CPI; weak record, BoE next week"
+   "note": "No lean: ~1.2965, +0.4% as USD eases; weak record, BoE next week"
   },
   "USDJPY": {
    "dir": -1,
@@ -215,7 +215,7 @@
    "wk_conf": 0,
    "wk_lo": 158.869,
    "wk_hi": 162.945,
-   "note": "Slight sell: 161.7 in intervention zone, BoJ Dec 18; against: Fed hike bets"
+   "note": "Slight sell: 161.1 in intervention zone, BoJ Dec 18; against: Fed hike bets"
   },
   "INTC": {
    "dir": 0,
