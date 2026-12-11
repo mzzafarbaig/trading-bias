@@ -1,5 +1,5 @@
 {
- "updated_unix": 1796972181,
+ "updated_unix": 1796975777,
  "valid_until_unix": 1797225300,
  "wk_until_unix": 1797223500,
  "risk_level": 1,
@@ -57,14 +57,14 @@
   },
   "USOIL": {
    "dir": -1,
-   "conf": 41,
-   "lo": 79.3,
-   "hi": 83.62,
+   "conf": 45,
+   "lo": 77.03,
+   "hi": 81.35,
    "wk_dir": -1,
    "wk_conf": 45,
    "wk_lo": 72.62,
    "wk_hi": 88.27,
-   "note": "Sell: glut outlook, stock builds; against: Hormuz/Houthi risk, WTI +1% Thu"
+   "note": "Sell: WTI ~79.7 multi-week low on supply-recovery bets; against: oversold, Hormuz risk"
   },
   "XNGUSD": {
    "dir": 1,
