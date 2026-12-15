@@ -1,5 +1,5 @@
 {
- "updated_unix": 1797292588,
+ "updated_unix": 1797296167,
  "valid_until_unix": 1797309900,
  "wk_until_unix": 1797828300,
  "risk_level": 0,
@@ -181,13 +181,13 @@
   "EURUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 1.07243,
-   "hi": 1.08463,
+   "lo": 1.0706,
+   "hi": 1.0776,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 1.06305,
    "wk_hi": 1.09401,
-   "note": "No lean: ~1.0746 new 1-yr low, USD firm vs ECB hike Thu; weak record"
+   "note": "No lean: ~1.0741 at 1-yr low, range re-centred; USD firm vs ECB hike Thu; weak record"
   },
   "GBPUSD": {
    "dir": 0,
