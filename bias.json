@@ -1,9 +1,9 @@
 {
- "updated_unix": 1797404170,
+ "updated_unix": 1797407773,
  "valid_until_unix": 1797482700,
  "wk_until_unix": 1797828300,
  "risk_level": 1,
- "risk_note": "VIX 25.4 after Fed hikes and hot PPI; UK CPI 12PM, US retail sales 6:30PM PKT, ECB/BoE Thu, BoJ Fri.",
+ "risk_note": "VIX 25.4 after Fed hikes and hot PPI; US retail sales 6:30PM PKT, EIA 8:30PM, ECB/BoE Thu, BoJ Fri.",
  "vix": 25.4,
  "vix_chg": 3.2,
  "regime_score": 25,
@@ -218,14 +218,14 @@
    "conf": 0,
    "lo": 1.27354,
    "hi": 1.29012,
-   "ev_t": 1797404400,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 1.27261,
    "wk_hi": 1.31125,
-   "note": "No lean: 1.2818 at yr low vs UK CPI 12PM and BoE Thu; weak record"
+   "ev_t": 1797427800,
+   "ev_dir": 0,
+   "ev_conf": 45,
+   "note": "No lean: UK CPI 3.6% vs 3.7% exp, mild GBP drag; BoE Thu; weak record"
   },
   "USDJPY": {
    "dir": 0,
