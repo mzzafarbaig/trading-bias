@@ -1,9 +1,9 @@
 {
- "updated_unix": 1797879406,
+ "updated_unix": 1797883020,
  "valid_until_unix": 1797914700,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
- "risk_note": "Iran tanker attacks keep oil and gold gap risk; US PCE and Q3 GDP Wed 6:30 PM PKT; thin holiday trade.",
+ "risk_note": "Iran tanker attacks keep oil and gold gap risk; House chip-export vote tonight; US PCE and Q3 GDP Wed 6:30 PM PKT.",
  "vix": 17.7,
  "vix_chg": 1.5,
  "regime_score": 34,
@@ -97,7 +97,7 @@
    "wk_conf": 0,
    "wk_lo": 119.06,
    "wk_hi": 163.38,
-   "note": "No lean: +14.6% in 2 days vs weekly downtrend and US chip-location rule for China"
+   "note": "No lean: 141 after +14.6% in 2 days; House chip-export vote tonight is binary"
   },
   "AMD": {
    "dir": 0,
