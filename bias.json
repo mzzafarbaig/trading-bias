@@ -1,5 +1,5 @@
 {
- "updated_unix": 1797976599,
+ "updated_unix": 1797980230,
  "valid_until_unix": 1798001100,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
@@ -80,13 +80,13 @@
   "BTCUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 44965.0,
-   "hi": 48965.0,
+   "lo": 47100.0,
+   "hi": 50300.0,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 36123.65,
    "wk_hi": 51218.61,
-   "note": "No lean: +4.4% bounce to 47.0k against sell call, oversold; re-centred"
+   "note": "No lean: bounce extends to 48.7k, +8% in a day, oversold vs weekly sell; re-centred"
   },
   "NVDA": {
    "dir": -1,
@@ -97,7 +97,7 @@
    "wk_conf": 0,
    "wk_lo": 119.06,
    "wk_hi": 163.38,
-   "note": "Sell: -5% premarket 134 on chip export bill; against: oversold, signing unclear"
+   "note": "Sell: closed 134.93 -4.6% on chip export bill; against: oversold, signing unclear"
   },
   "AMD": {
    "dir": 0,
