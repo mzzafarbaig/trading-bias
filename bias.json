@@ -1,11 +1,11 @@
 {
- "updated_unix": 1797969393,
+ "updated_unix": 1797972999,
  "valid_until_unix": 1798001100,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
  "risk_note": "Chip export bill hits semis, Nasdaq futures -1.4%; PCE+GDP Wed 6:30 PM PKT; US shut Fri.",
- "vix": 17.7,
- "vix_chg": 4.2,
+ "vix": 17.2,
+ "vix_chg": 1.4,
  "regime_score": 31,
  "regime_ceiling": 45,
  "regime_note": "Uptrend 31 Cautious, breadth unavailable, defensive 30-60%",
@@ -78,15 +78,15 @@
    "note": "Sell: 3.53, mild weather, HDDs cut, record output; against: record LNG feedgas"
   },
   "BTCUSD": {
-   "dir": -1,
-   "conf": 48,
-   "lo": 42655.2,
-   "hi": 47295.2,
+   "dir": 0,
+   "conf": 0,
+   "lo": 44965.0,
+   "hi": 48965.0,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 36123.65,
    "wk_hi": 51218.61,
-   "note": "Sell: 45.4k, below 20/50/200d, trend down; against: weekly RSI 26, fear index 14"
+   "note": "No lean: +4.4% bounce to 47.0k against sell call, oversold; re-centred"
   },
   "NVDA": {
    "dir": -1,
