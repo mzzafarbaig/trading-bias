@@ -1,5 +1,5 @@
 {
- "updated_unix": 1797958596,
+ "updated_unix": 1797962225,
  "valid_until_unix": 1798001100,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
@@ -108,7 +108,7 @@
    "wk_conf": 50,
    "wk_lo": 447.87,
    "wk_hi": 621.13,
-   "note": "No lean: -5.5% premarket near 470 on chip export bill; weak record; re-centred"
+   "note": "No lean: -8% intraday near 465 on chip export bill; weak record; in range"
   },
   "MSFT": {
    "dir": -1,
