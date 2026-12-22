@@ -1,5 +1,5 @@
 {
- "updated_unix": 1797908196,
+ "updated_unix": 1797911789,
  "valid_until_unix": 1797914700,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
@@ -31,7 +31,7 @@
    "wk_conf": 50,
    "wk_lo": 7159.71,
    "wk_hi": 7736.49,
-   "note": "Slight buy: futures 7,411 (+0.5%) after +1.5% Fri; against: below 50d 7,449, weak breadth"
+   "note": "Slight buy: futures 7,422 holding Fri gain; against: below 50d 7,449, weak breadth"
   },
   "XAUUSD": {
    "dir": 0,
@@ -86,7 +86,7 @@
    "wk_conf": 55,
    "wk_lo": 36123.65,
    "wk_hi": 51218.61,
-   "note": "Sell: 44.7k (-3.7%), below 50d 59.6k, trend down; against: oversold near 40.9k low"
+   "note": "Sell: 45.8k bounce, below 50d 59.6k, trend down; against: oversold near 40.9k low"
   },
   "NVDA": {
    "dir": 0,
