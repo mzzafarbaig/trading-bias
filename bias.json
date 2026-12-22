@@ -1,319 +1,319 @@
 {
- "updated_unix": 1797911789,
- "valid_until_unix": 1797914700,
+ "updated_unix": 1797915731,
+ "valid_until_unix": 1798001100,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
- "risk_note": "Iran tanker attacks keep oil and gold gap risk; House chip-export vote tonight; US PCE and Q3 GDP Wed 6:30 PM PKT.",
+ "risk_note": "US PCE and Q3 GDP Wed 6:30 PM PKT; Gulf tanker attacks keep oil and gold gap risk; US shut Fri.",
  "vix": 17.0,
  "vix_chg": -2.2,
- "regime_score": 34,
+ "regime_score": 31,
  "regime_ceiling": 45,
- "regime_note": "Uptrend 34 Cautious, breadth unavailable, defensive 30-60%",
+ "regime_note": "Uptrend 31 Cautious, breadth unavailable, defensive 30-60%",
  "wk_note": "Christmas week, thin trade: Gulf tanker attacks, PCE+GDP Wed, early close Thu, shut Fri",
  "markets": {
   "USTEC": {
    "dir": 1,
-   "conf": 41,
-   "lo": 27920.74,
-   "hi": 28702.76,
+   "conf": 40,
+   "lo": 28048.75,
+   "hi": 28798.75,
    "wk_dir": 1,
    "wk_conf": 50,
    "wk_lo": 27221.26,
    "wk_hi": 29868.56,
-   "note": "Slight buy: Fri rally, VIX 17, Santa season; against: below 50d, Fed hike, weak breadth"
+   "note": "Slight buy: 4-day rally, VIX 17, Santa season; against: chip bill, 5% yields, weak breadth"
   },
   "US500": {
    "dir": 1,
-   "conf": 40,
-   "lo": 7300.2,
-   "hi": 7502.33,
+   "conf": 41,
+   "lo": 7335.31,
+   "hi": 7533.81,
    "wk_dir": 1,
    "wk_conf": 50,
    "wk_lo": 7159.71,
    "wk_hi": 7736.49,
-   "note": "Slight buy: futures 7,422 holding Fri gain; against: below 50d 7,449, weak breadth"
+   "note": "Slight buy: futures 7,410 after 4th up day; against: below 50d 7,448, weak breadth"
   },
   "XAUUSD": {
-   "dir": 0,
-   "conf": 0,
-   "lo": 3564.38,
-   "hi": 3779.62,
+   "dir": -1,
+   "conf": 42,
+   "lo": 3484.8,
+   "hi": 3698.4,
    "wk_dir": -1,
    "wk_conf": 52,
    "wk_lo": 3398.65,
    "wk_hi": 3836.01,
-   "note": "No lean: 3,645 (-0.9%), trend down, Fed hawkish vs Gulf tanker attacks; weak record"
+   "note": "Sell: 3,618, below 20/50/200d, Fed hike odds; against: Gulf tanker attacks; weak record"
   },
   "XAGUSD": {
-   "dir": 0,
-   "conf": 0,
-   "lo": 40.71,
-   "hi": 45.49,
+   "dir": -1,
+   "conf": 40,
+   "lo": 38.97,
+   "hi": 43.48,
    "wk_dir": -1,
    "wk_conf": 50,
    "wk_lo": 36.5,
    "wk_hi": 47.06,
-   "note": "No lean: 43.1, daily and weekly trend down vs oversold; weak record"
+   "note": "Sell: 41.8, daily and weekly trend down; against: weekly RSI 35 near oversold; weak record"
   },
   "USOIL": {
    "dir": 1,
-   "conf": 50,
-   "lo": 79.5,
-   "hi": 84.3,
+   "conf": 48,
+   "lo": 79.95,
+   "hi": 84.35,
    "wk_dir": 1,
    "wk_conf": 55,
    "wk_lo": 77.17,
    "wk_hi": 88.17,
-   "note": "Buy: WTI 81.3, Iran tanker strikes, Houthi Jazan attack; against: record US output"
+   "note": "Buy: WTI 81.6, Iran tanker and Houthi attacks, US crude draws; against: record US output"
   },
   "XNGUSD": {
    "dir": -1,
-   "conf": 40,
-   "lo": 3.312,
-   "hi": 3.692,
+   "conf": 50,
+   "lo": 3.355,
+   "hi": 3.635,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 3.19,
    "wk_hi": 3.91,
-   "note": "Slight sell: 3.55, mild weather outlook; against: record LNG demand, short covering"
+   "note": "Sell: 3.53, mild weather, HDDs cut, record output; against: record LNG feedgas"
   },
   "BTCUSD": {
    "dir": -1,
    "conf": 48,
-   "lo": 42582.62,
-   "hi": 47343.23,
+   "lo": 42655.2,
+   "hi": 47295.2,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 36123.65,
    "wk_hi": 51218.61,
-   "note": "Sell: 45.8k bounce, below 50d 59.6k, trend down; against: oversold near 40.9k low"
+   "note": "Sell: 45.6k, below 20/50/200d, trend down; against: weekly RSI 26, fear index 14"
   },
   "NVDA": {
-   "dir": 0,
-   "conf": 0,
-   "lo": 133.42,
-   "hi": 149.02,
+   "dir": -1,
+   "conf": 52,
+   "lo": 131.84,
+   "hi": 147.2,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 119.06,
    "wk_hi": 163.38,
-   "note": "No lean: 141 after +14.6% in 2 days; House chip-export vote tonight is binary"
+   "note": "Sell: chip export bill passed House 331-0, below 50d 172; against: +8% in 10 days"
   },
   "AMD": {
    "dir": 0,
    "conf": 0,
-   "lo": 471.83,
-   "hi": 553.85,
+   "lo": 465.69,
+   "hi": 544.19,
    "wk_dir": 1,
    "wk_conf": 50,
    "wk_lo": 447.87,
    "wk_hi": 621.13,
-   "note": "No lean: trend up, above 50d, but +14% in 10 days; weak record, weak breadth"
+   "note": "No lean: trend up, above 50d, but +18% in 10 days; weak record, weak breadth"
   },
   "MSFT": {
    "dir": -1,
-   "conf": 44,
-   "lo": 452.9,
-   "hi": 468.9,
+   "conf": 50,
+   "lo": 435.25,
+   "hi": 472.86,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 411.16,
    "wk_hi": 476.74,
-   "note": "Sell: below 50d 502, weekly down; against: +2.4% today to 463, tech bid"
+   "note": "Sell: 459 below 20/50d, weekly down; against: megacaps led Monday, tech bid"
   },
   "AAPL": {
    "dir": 0,
    "conf": 0,
-   "lo": 330.99,
-   "hi": 344.53,
+   "lo": 335.16,
+   "hi": 348.86,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 321.78,
    "wk_hi": 353.74,
-   "note": "No lean: 337.8 (+2.7% Fri) vs below 50d 345; weak record"
+   "note": "No lean: 342 just under 50d 346 vs +1.7% Monday, momentum rising; weak record"
   },
   "TSLA": {
-   "dir": 1,
-   "conf": 48,
-   "lo": 376.39,
-   "hi": 421.57,
+   "dir": 0,
+   "conf": 0,
+   "lo": 373.3,
+   "hi": 409.78,
    "wk_dir": 1,
    "wk_conf": 66,
    "wk_lo": 362.76,
    "wk_hi": 444.28,
-   "note": "Buy: above 20/50d, weekly trend up; against: +4.8% Fri, weak breadth"
+   "note": "No lean: above 20/50/200d but -2.5% Monday; weak record, weak breadth"
   },
   "META": {
    "dir": 1,
-   "conf": 49,
-   "lo": 693.16,
-   "hi": 744.63,
+   "conf": 50,
+   "lo": 703.05,
+   "hi": 754.89,
    "etf": 1,
    "wk_dir": 1,
    "wk_conf": 60,
    "wk_lo": 668.02,
    "wk_hi": 786.53,
-   "note": "Buy: +2.8% today to 732, above 50/200d; against: +17% in 10 days, weak breadth"
+   "note": "Buy: 722 above 20/50/200d, XLC strong; against: +11% in 10 days, weak breadth"
   },
   "AMZN": {
-   "dir": 1,
-   "conf": 49,
-   "lo": 257.48,
-   "hi": 275.87,
+   "dir": 0,
+   "conf": 0,
+   "lo": 260.96,
+   "hi": 278.28,
    "wk_dir": 1,
    "wk_conf": 65,
    "wk_lo": 250.38,
    "wk_hi": 287.71,
-   "note": "Buy: +1.9% today to 269.5, above 20/50d; against: weak breadth, regime cautious"
+   "note": "No lean: above 20/50d, RSI 61, but weak record and weak breadth"
   },
   "GOOGL": {
-   "dir": 0,
-   "conf": 0,
-   "lo": 287.3,
-   "hi": 300.3,
+   "dir": 1,
+   "conf": 40,
+   "lo": 283.41,
+   "hi": 301.41,
    "etf": 1,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 257.37,
    "wk_hi": 307.61,
-   "note": "No lean: +4% today to 293.8, testing 50d 297.5 vs weekly trend down"
+   "note": "Slight buy: above 20d, XLC strong; against: below 50d 296, weekly trend down"
   },
   "EURUSD": {
-   "dir": 0,
-   "conf": 0,
-   "lo": 1.06698,
-   "hi": 1.07598,
+   "dir": -1,
+   "conf": 45,
+   "lo": 1.06078,
+   "hi": 1.07318,
    "wk_dir": -1,
    "wk_conf": 50,
    "wk_lo": 1.05209,
    "wk_hi": 1.07827,
-   "note": "No lean: euro +0.45% to 1.0715 against sell call; daily trend still down"
+   "note": "Sell: 1.0685 near 52-wk low, Fed hiking, 10y 5%; against: weekly RSI 19; weak record"
   },
   "GBPUSD": {
    "dir": 0,
    "conf": 0,
-   "lo": 1.27108,
-   "hi": 1.285,
+   "lo": 1.26945,
+   "hi": 1.28245,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 1.26196,
    "wk_hi": 1.29412,
-   "note": "No lean: 1.278 at 52-wk low, RSI 28 oversold; BoE Feb hike talk; weak record"
+   "note": "No lean: 1.276 at 52-wk low, RSI 26 oversold vs Fed hikes; weak record"
   },
   "USDJPY": {
    "dir": 1,
-   "conf": 46,
-   "lo": 161.23379,
-   "hi": 162.67436,
+   "conf": 45,
+   "lo": 161.09875,
+   "hi": 162.45675,
    "wk_dir": 1,
    "wk_conf": 55,
    "wk_lo": 160.5132,
    "wk_hi": 163.87534,
-   "note": "Buy: yen weak despite BoJ hike, trend up; against: intervention risk near 162"
+   "note": "Buy: 161.6 above 20/50d, Fed hiking; against: intervention risk near 162; weak record"
   },
   "INTC": {
    "dir": 0,
    "conf": 0,
-   "lo": 55.25,
-   "hi": 62.35,
+   "lo": 55.71,
+   "hi": 62.69,
    "wk_dir": -1,
    "wk_conf": 50,
    "wk_lo": 42.45,
    "wk_hi": 68.61,
-   "note": "Range only at 58.80; below 50d 68"
+   "note": "Range only at 59.20; below 50d 67"
   },
   "CSCO": {
    "dir": 0,
    "conf": 0,
-   "lo": 125.45,
-   "hi": 136.49,
+   "lo": 126.02,
+   "hi": 136.98,
    "wk_dir": 1,
    "wk_conf": 55,
    "wk_lo": 123.86,
    "wk_hi": 142.81,
-   "note": "Range only at 130.97; +20% in 10 days, overbought"
+   "note": "Range only at 131.50; +19% in 10 days, RSI 76"
   },
   "NFLX": {
    "dir": 0,
    "conf": 0,
-   "lo": 61.13,
-   "hi": 65.05,
+   "lo": 61.05,
+   "hi": 65.09,
    "etf": 1,
    "wk_dir": 0,
    "wk_conf": 0,
    "wk_lo": 56.46,
    "wk_hi": 66.6,
-   "note": "Range only at 63.09, re-centred after +2.5% today"
+   "note": "Range only at 63.07, above 20/50d"
   },
   "EBAY": {
    "dir": 0,
    "conf": 0,
-   "lo": 97.63,
-   "hi": 104.53,
+   "lo": 95.6,
+   "hi": 102.5,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 91.43,
    "wk_hi": 106.87,
-   "note": "Range only at 101.08; below 50d 115"
+   "note": "Range only at 99.05 after -2% Monday; below 50d"
   },
   "BAC": {
    "dir": 0,
    "conf": 0,
-   "lo": 45.47,
-   "hi": 47.65,
+   "lo": 45.81,
+   "hi": 47.99,
    "etf": -1,
    "wk_dir": -1,
    "wk_conf": 52,
    "wk_lo": 42.64,
    "wk_hi": 48.92,
-   "note": "Range only at 46.56; financials sector weak"
+   "note": "Range only at 46.90; financials sector weak"
   },
   "JPM": {
    "dir": 0,
    "conf": 0,
-   "lo": 297.13,
-   "hi": 311.33,
+   "lo": 298.87,
+   "hi": 312.99,
    "etf": -1,
    "wk_dir": -1,
    "wk_conf": 55,
    "wk_lo": 282.57,
    "wk_hi": 317.22,
-   "note": "Range only at 304.23; below 50d 326, financials weak"
+   "note": "Range only at 305.93; below 50d 326"
   },
   "MA": {
    "dir": 0,
    "conf": 0,
-   "lo": 642.43,
-   "hi": 667.17,
+   "lo": 646.59,
+   "hi": 671.39,
    "etf": -1,
    "wk_dir": 1,
    "wk_conf": 50,
    "wk_lo": 631.93,
    "wk_hi": 692.92,
-   "note": "Range only at 654.80"
+   "note": "Range only at 658.99"
   },
   "V": {
    "dir": 0,
    "conf": 0,
-   "lo": 420.36,
-   "hi": 436.06,
+   "lo": 424.75,
+   "hi": 440.65,
    "etf": -1,
    "wk_dir": 1,
    "wk_conf": 55,
    "wk_lo": 413.49,
    "wk_hi": 452.75,
-   "note": "Range only at 428.21"
+   "note": "Range only at 432.70; above 20/50d"
   },
   "BA": {
    "dir": 0,
    "conf": 0,
-   "lo": 156.05,
-   "hi": 165.77,
+   "lo": 156.3,
+   "hi": 166.06,
    "wk_dir": -1,
    "wk_conf": 52,
    "wk_lo": 140.53,
    "wk_hi": 165.83,
-   "note": "Range only at 160.91, re-centred after +2.9% today; below 50d 172"
+   "note": "Range only at 161.18; below 50d 171"
   },
   "MMM": {
    "dir": 0,
@@ -324,7 +324,7 @@
    "wk_conf": 55,
    "wk_lo": 178.01,
    "wk_hi": 197.8,
-   "note": "Range only at 185.43"
+   "note": "Range only, kept from last run near 185 (no fresh quote)"
   },
   "PM": {
    "dir": 0,
@@ -337,42 +337,42 @@
    "wk_conf": 50,
    "wk_lo": 164.84,
    "wk_hi": 190.6,
-   "note": "Range only at 180.94; goes ex-dividend 24 Dec, 1.60 a share"
+   "note": "Range only, kept from last run near 181; goes ex-dividend 24 Dec, 1.60 a share"
   },
   "PFE": {
    "dir": 0,
    "conf": 0,
-   "lo": 25.09,
-   "hi": 26.49,
+   "lo": 25.4,
+   "hi": 26.82,
    "etf": -1,
    "wk_dir": -1,
    "wk_conf": 60,
    "wk_lo": 23.84,
    "wk_hi": 26.96,
-   "note": "Range only at 25.79; downtrend, RSI 30"
+   "note": "Range only at 26.11; downtrend, RSI 34"
   },
   "NKE": {
    "dir": 0,
    "conf": 0,
-   "lo": 30.62,
-   "hi": 32.88,
+   "lo": 31.24,
+   "hi": 33.54,
    "wk_dir": -1,
    "wk_conf": 58,
    "wk_lo": 27.82,
    "wk_hi": 34.11,
-   "note": "Range only at 31.75; at 52-wk low after Q2 revenue miss"
+   "note": "Range only at 32.39; near 52-wk low"
   },
   "T": {
    "dir": 0,
    "conf": 0,
-   "lo": 22.97,
-   "hi": 24.27,
+   "lo": 22.98,
+   "hi": 24.16,
    "etf": 1,
    "wk_dir": 1,
    "wk_conf": 64,
    "wk_lo": 22.44,
    "wk_hi": 25.58,
-   "note": "Range only at 23.62; above 20/50d, XLC strong"
+   "note": "Range only at 23.57; above 20/50d, XLC strong"
   },
   "YUMC": {
    "dir": 0,
@@ -383,7 +383,7 @@
    "wk_conf": 52,
    "wk_lo": 49.62,
    "wk_hi": 54.9,
-   "note": "Range only at 51.60"
+   "note": "Range only, kept from last run near 51.6 (no fresh quote)"
   }
  }
 }
