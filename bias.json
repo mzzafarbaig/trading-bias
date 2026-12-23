@@ -1,5 +1,5 @@
 {
- "updated_unix": 1798037841,
+ "updated_unix": 1798041407,
  "valid_until_unix": 1798087500,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
@@ -60,14 +60,11 @@
    "conf": 0,
    "lo": 80.0,
    "hi": 86.0,
-   "ev_t": 1798039800,
-   "ev_dir": 0,
-   "ev_conf": 45,
    "wk_dir": 1,
    "wk_conf": 55,
    "wk_lo": 77.17,
    "wk_hi": 88.17,
-   "note": "No lean: WTI ~82, -2.8% as Trump rules out near-term Iran strikes; EIA 8:30PM"
+   "note": "No lean: WTI ~81.4, -3.5% as Trump rules out near-term Iran strikes"
   },
   "XNGUSD": {
    "dir": -1,
