@@ -1,5 +1,5 @@
 {
- "updated_unix": 1798034322,
+ "updated_unix": 1798037841,
  "valid_until_unix": 1798087500,
  "wk_until_unix": 1798433100,
  "risk_level": 1,
@@ -42,7 +42,7 @@
    "wk_conf": 52,
    "wk_lo": 3398.65,
    "wk_hi": 3836.01,
-   "note": "Sell: 3,615 below 20/50d, hot PCE, 10y 5%; against: Gulf attacks; weak record"
+   "note": "Sell: 3,582 below 20/50d, hot PCE, 10y 5%; against: Gulf attacks; weak record"
   },
   "XAGUSD": {
    "dir": -1,
@@ -53,7 +53,7 @@
    "wk_conf": 50,
    "wk_lo": 36.5,
    "wk_hi": 47.06,
-   "note": "Sell: 41.2 below 20/50d, RSI 39; against: near oversold; weak record"
+   "note": "Sell: 41.0 below 20/50d, RSI 39; against: near oversold; weak record"
   },
   "USOIL": {
    "dir": 0,
@@ -89,7 +89,7 @@
    "wk_conf": 55,
    "wk_lo": 36123.65,
    "wk_hi": 51218.61,
-   "note": "No lean: 46.9k, +4% rebound, above 20d, far below 50d 58.4k; weak record"
+   "note": "No lean: 46.5k after rebound, above 20d, far below 50d 58.4k; weak record"
   },
   "NVDA": {
    "dir": -1,
