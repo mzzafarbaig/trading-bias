@@ -1,5 +1,5 @@
 {
- "updated_unix": 1798264555,
+ "updated_unix": 1798268177,
  "valid_until_unix": 1798434900,
  "wk_until_unix": 1798433100,
  "risk_level": 0,
@@ -86,7 +86,7 @@
    "wk_conf": 55,
    "wk_lo": 36123.65,
    "wk_hi": 51218.61,
-   "note": "No lean: 48.95k -1.8%, above 20d, below 50d 57.1k; weekend thin; weak record"
+   "note": "No lean: 48.9k -1.9%, above 20d, below 50d 57.1k; weekend thin; weak record"
   },
   "NVDA": {
    "dir": 1,
