@@ -1,11 +1,11 @@
 {
- "updated_unix": 1798491414,
+ "updated_unix": 1798495009,
  "valid_until_unix": 1798519500,
  "wk_until_unix": 1799037900,
  "risk_level": 1,
  "risk_note": "US strike on Cuba, Havana cut ties; chip-curb law Fri; FOMC minutes Thu 12AM PKT.",
- "vix": 15.5,
- "vix_chg": 4.3,
+ "vix": 15.4,
+ "vix_chg": 4.1,
  "regime_score": 51,
  "regime_ceiling": 70,
  "regime_note": "Uptrend 51 Neutral, breadth unavailable, reduced exposure 60-80%",
@@ -86,7 +86,7 @@
    "wk_conf": 52,
    "wk_lo": 39005.11,
    "wk_hi": 53916.94,
-   "note": "Sell lean: ~48.4k -3% risk-off, below 50d, all TFs sell; against: 47.6k support"
+   "note": "Sell lean: ~48.6k -1.2%, below 50d 55.5k, all TFs sell; against: 47.6k support"
   },
   "NVDA": {
    "dir": 0,
