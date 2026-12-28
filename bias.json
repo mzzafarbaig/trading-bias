@@ -1,11 +1,11 @@
 {
- "updated_unix": 1798487783,
+ "updated_unix": 1798491414,
  "valid_until_unix": 1798519500,
  "wk_until_unix": 1799037900,
  "risk_level": 1,
  "risk_note": "US strike on Cuba, Havana cut ties; chip-curb law Fri; FOMC minutes Thu 12AM PKT.",
- "vix": 16.6,
- "vix_chg": 12.1,
+ "vix": 15.5,
+ "vix_chg": 4.3,
  "regime_score": 51,
  "regime_ceiling": 70,
  "regime_note": "Uptrend 51 Neutral, breadth unavailable, reduced exposure 60-80%",
@@ -20,7 +20,7 @@
    "wk_conf": 50,
    "wk_lo": 26964.32,
    "wk_hi": 30046.13,
-   "note": "No lean: Nasdaq -0.8% on Cuba strike, Havana cut ties, chip-curb law; daily uptrend"
+   "note": "No lean: Nasdaq pared Cuba-strike losses into close, chip-curb law; daily uptrend"
   },
   "US500": {
    "dir": 0,
@@ -31,7 +31,7 @@
    "wk_conf": 52,
    "wk_lo": 7252.17,
    "wk_hi": 7827.71,
-   "note": "No lean: ~7,395 -0.5%, VIX 16.6 +12% on Cuba tension vs daily strong buy"
+   "note": "No lean: ~7,417 -0.2% pared losses, VIX 15.5 eased from 17.3 on Cuba tension"
   },
   "XAUUSD": {
    "dir": -1,
@@ -97,7 +97,7 @@
    "wk_conf": 0,
    "wk_lo": 119.78,
    "wk_hi": 163.88,
-   "note": "No lean: ~139.8 -1.5% after open, below 50d 167; AI-chip export law weighs"
+   "note": "No lean: ~142 flat after recovering intraday, below 50d 167; AI-chip export law"
   },
   "AMD": {
    "dir": 0,
@@ -108,7 +108,7 @@
    "wk_conf": 0,
    "wk_lo": 396.49,
    "wk_hi": 565.71,
-   "note": "No lean: ~471 -2% after open, below 50d 485, chip-law risk; weak record"
+   "note": "No lean: ~485 +0.7% at 50d 485, chip-law risk; weak record"
   },
   "MSFT": {
    "dir": 0,
